@@ -2,7 +2,7 @@
   "schema_version": 1,
   "symbol": "601398.SH",
   "symbol_name": "工商银行",
-  "updated_at": "2026-12-17T00:30:00+08:00",
+  "updated_at": "2026-12-17T10:33:00+08:00",
   "account": {
     "initial_capital": 100000.0,
     "capital_base": 124405.0,
@@ -41,18 +41,18 @@
     }
   ],
   "intraday_update": {
-    "time": "2026-12-17T10:20:00+08:00",
-    "price": 8.58,
-    "pct": -2.05,
+    "time": "2026-12-17T10:33:00+08:00",
+    "price": 8.62,
+    "pct": -1.71,
     "low": 8.56,
-    "volume_hands": 1873479,
-    "amount": 1618410071,
-    "volume_ratio": 2.52,
-    "inner_pct": 67.6,
-    "trigger": "hard_stop 8.59 盘中触及(最低8.56)",
-    "action": "SELL 250 @8.58",
-    "realized_pnl": -63.59,
-    "note": "用户临时问询『跌得很厉害是否补仓』；结论：否决补仓，执行止损清仓"
+    "volume_hands": 2130546,
+    "amount": 1839135771,
+    "volume_ratio": null,
+    "inner_pct": null,
+    "trigger": "用户确认全部清仓；账户刷新核对",
+    "action": "已清仓，无持仓",
+    "realized_pnl": -99.7,
+    "note": "10:32刷新:8.62(-1.71%)自低点8.56回升0.06;清仓后持仓0股、现金124305.30、总资产124305.30、仓位0%;两笔已实现合计-36.11(12-16@8.69)+-63.59(12-17@8.58)=-99.70,与累计盈亏完全一致;若按10:32价8.62卖出可多收10.00元(执行价偏保守4分)"
   },
   "pending_order": null,
   "exit_plan": {
