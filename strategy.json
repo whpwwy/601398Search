@@ -7,7 +7,6 @@
   "no_daily_trade_requirement": true,
   "holding_horizon": "12 个月以上；建仓期 3-12 个月，按估值分档而非按日历推进",
   "expected_return_target": "年化 8-12%（股息 3.4-3.6% + 净资产年增 3-5% + 估值修复 0-4%），不设月度/季度收益目标",
-
   "universe": [
     {
       "code": "601398",
@@ -23,7 +22,7 @@
       "nim": 1.29,
       "last_close": 8.96,
       "last_close_date": "2026-12-25",
-      "pb_now": 0.80,
+      "pb_now": 0.8,
       "yield_now": 3.57
     },
     {
@@ -44,31 +43,107 @@
       "yield_now": 3.38
     }
   ],
-
   "valuation_thresholds": {
     "rule": "买入必须由估值触发：PB ≤ 档位阈值 或 股息率 ≥ 档位阈值（二者满足其一即可）；价格档位仅是把估值阈值换算成可执行的限价。技术形态只能推迟、不能提前触发。",
     "trigger_price_formula": "PB 口径价 = BPS × PB阈值；股息率口径价 = DPS_TTM ÷ 股息率阈值；取二者较高者为该档触发价（先到先触发）",
     "601398": {
       "buy_tiers": [
-        {"tier": 1, "pb": 0.72, "price_by_pb": 8.06, "yield_pct": 3.97, "price_by_yield": 8.06, "price": 8.06, "shares": 1200, "target_pct_of_assets": 7.78},
-        {"tier": 2, "pb": 0.681, "price_by_pb": 7.62, "yield_pct": 4.2, "price_by_yield": 7.62, "price": 7.62, "shares": 1300, "target_pct_of_assets": 7.97},
-        {"tier": 3, "pb": 0.63, "price_by_pb": 7.05, "yield_pct": 4.54, "price_by_yield": 7.05, "price": 7.05, "shares": 1600, "target_pct_of_assets": 9.07}
+        {
+          "tier": 1,
+          "pb": 0.72,
+          "price_by_pb": 8.06,
+          "yield_pct": 3.97,
+          "price_by_yield": 8.06,
+          "price": 8.06,
+          "shares": 1000,
+          "target_pct_of_assets": 6.48
+        },
+        {
+          "tier": 2,
+          "pb": 0.681,
+          "price_by_pb": 7.62,
+          "yield_pct": 4.2,
+          "price_by_yield": 7.62,
+          "price": 7.62,
+          "shares": 1100,
+          "target_pct_of_assets": 6.74
+        },
+        {
+          "tier": 3,
+          "pb": 0.63,
+          "price_by_pb": 7.05,
+          "yield_pct": 4.54,
+          "price_by_yield": 7.05,
+          "price": 7.05,
+          "shares": 1300,
+          "target_pct_of_assets": 7.37
+        }
       ],
       "sell_tiers": [
-        {"tier": 1, "pb": 0.95, "price": 10.63, "yield_pct": 3.01, "action": "减半"},
-        {"tier": 2, "pb": 1.05, "price": 11.75, "yield_pct": 2.72, "action": "清仓最后持仓"}
+        {
+          "tier": 1,
+          "pb": 0.95,
+          "price": 10.63,
+          "yield_pct": 3.01,
+          "action": "减半"
+        },
+        {
+          "tier": 2,
+          "pb": 1.05,
+          "price": 11.75,
+          "yield_pct": 2.72,
+          "action": "清仓最后持仓"
+        }
       ],
-      "no_buy_zone": "PB 0.72-0.80 之间（当前 8.96 / PB 0.80）只观察不建仓；PB > 0.88 不新增任何仓位"
+      "no_buy_zone": "PB 0.72-0.80 之间（当前 8.96 / PB 0.80）只观察不建仓；PB > 0.88 不新增任何仓位",
+      "note": "2026-12-28 01:45 已按用户指令建仓 500 股 @8.882（成本口径含费，市值 4,480.00 元 / 占总资产 3.60% 于 12-25 收盘价）；三档规模按单票 25% 上限等比压缩为 1,000/1,100/1,300 股（3,400 股 / 25,607 元 / 20.60%），底仓＋三档合计 3,900 股 / 30,087 元 / 24.20%"
     },
     "601288": {
       "buy_tiers": [
-        {"tier": 1, "pb": 0.85, "price_by_pb": 7.02, "yield_pct": 3.7, "price": 7.02, "shares": 900, "target_pct_of_assets": 5.08},
-        {"tier": 2, "pb": 0.786, "price_by_pb": 6.49, "yield_pct": 4.0, "price_by_yield": 6.49, "price": 6.49, "shares": 1000, "target_pct_of_assets": 5.22},
-        {"tier": 3, "pb": 0.7, "price_by_pb": 5.78, "yield_pct": 4.49, "price": 5.78, "shares": 1000, "target_pct_of_assets": 4.65}
+        {
+          "tier": 1,
+          "pb": 0.85,
+          "price_by_pb": 7.02,
+          "yield_pct": 3.7,
+          "price": 7.02,
+          "shares": 900,
+          "target_pct_of_assets": 5.08
+        },
+        {
+          "tier": 2,
+          "pb": 0.786,
+          "price_by_pb": 6.49,
+          "yield_pct": 4.0,
+          "price_by_yield": 6.49,
+          "price": 6.49,
+          "shares": 1000,
+          "target_pct_of_assets": 5.22
+        },
+        {
+          "tier": 3,
+          "pb": 0.7,
+          "price_by_pb": 5.78,
+          "yield_pct": 4.49,
+          "price": 5.78,
+          "shares": 1000,
+          "target_pct_of_assets": 4.65
+        }
       ],
       "sell_tiers": [
-        {"tier": 1, "pb": 1.05, "price": 8.67, "yield_pct": 3.0, "action": "减半"},
-        {"tier": 2, "pb": 1.15, "price": 9.5, "yield_pct": 2.73, "action": "清仓最后持仓"}
+        {
+          "tier": 1,
+          "pb": 1.05,
+          "price": 8.67,
+          "yield_pct": 3.0,
+          "action": "减半"
+        },
+        {
+          "tier": 2,
+          "pb": 1.15,
+          "price": 9.5,
+          "yield_pct": 2.73,
+          "action": "清仓最后持仓"
+        }
       ],
       "no_buy_zone": "PB 0.85-0.93 之间（当前 7.69 / PB 0.93）只观察不建仓；PB > 0.96 不新增任何仓位"
     },
@@ -79,19 +154,39 @@
       "十年期国债收益率变动超过 50bp 时复核股息率阈值的相对吸引力"
     ]
   },
-
   "position_framework": {
     "max_single_pct": 25,
     "max_total_equity_pct": 40,
     "max_first_tranche_pct": 8,
     "cash_floor_pct": 60,
-    "per_symbol_target_pct": {"601398": 25, "601288": 15},
+    "per_symbol_target_pct": {
+      "601398": 25,
+      "601288": 15
+    },
     "tranche_rule": "每标的 3 档，档间隔约 5-8%（对应 PB 每档 0.04-0.06），不因短期反弹追买、不因未成交而提价",
     "share_formula": "shares = floor(target_amount / price / 100) × 100",
     "no_leverage": true,
-    "no_averaging_down_rule": "允许按预先设定的更低估值档位加仓（属计划内分批建仓，不算摊平）；禁止在同一档位重复加仓、禁止因浮亏临时新增档位"
+    "no_averaging_down_rule": "允许按预先设定的更低估值档位加仓（属计划内分批建仓，不算摊平）；禁止在同一档位重复加仓、禁止因浮亏临时新增档位",
+    "current_positions": {
+      "601398": {
+        "shares": 500,
+        "cost": 8.882,
+        "market_value": 4480.0,
+        "pct_of_assets": 3.6,
+        "entry_date": "2026-12-28",
+        "hard_floor": 7.55,
+        "note": "-15%底线按当前成本计7.55；全档成交后加权成本7.7046×0.85＝6.55"
+      },
+      "601288": {
+        "shares": 0,
+        "cost": 0.0,
+        "market_value": 0.0,
+        "pct_of_assets": 0.0,
+        "note": "空仓，等待PB≤0.85(7.02)"
+      }
+    },
+    "allocation_check": "工行 24.20%（底仓3.60%+加仓20.60%）+ 农行 14.95% = 39.15% ≤40%；现金 60.85% ≥60%"
   },
-
   "exit_rules": {
     "principle": "卖出由「估值到位」或「基本面破坏」决定，不由价格波动决定；取消 -2.5% 技术止损。",
     "fundamental_stop_conditions": [
@@ -106,7 +201,6 @@
     "hard_floor_note": "仅作为极端保护：单票浮亏达 -15% 且未出现基本面恶化时，减半而非清仓；若同时出现上述任一基本面破坏条件则清仓，不等 -15%",
     "tax_and_fee_note": "长期持有优先跨过 1 个月/1 年（红利税与心理成本），不做月度再平衡"
   },
-
   "cadence": {
     "daily": "精简日报（估值监控）：最新价、PB、股息率、距最近触发价的距离、持仓与风控状态、近 20 日相对中证银行表现。不强制给出委托单。",
     "order_emission": "仅在三类情形下输出新的可执行委托单：①价格进入某档估值阈值 ±1% ②持仓触发减仓/清仓档 ③基本面事件需重定档位",
@@ -114,7 +208,6 @@
     "review": "每月复核一次估值阈值与档位；每季度复核 ROE/不良/拨备/息差与 BPS",
     "ledger": "每日仍追加 HOLD 行（保持连续性），action 写 HOLD，note 记录当日 PB/股息率/距触发价"
   },
-
   "daily_metrics_to_track": [
     "收盘价（不复权）与前复权 YTD",
     "PB = 收盘价 ÷ 最新摊薄 BPS",
@@ -125,7 +218,6 @@
     "相对中证银行 399986 的 20 日与 YTD 超额",
     "负面事件清单与负面强度 0-5"
   ],
-
   "deprecated_rules": [
     "「每日必须输出具体委托单」→ 改为仅估值触发时输出",
     "「空仓时每标的必须给 2-3 档回踩买入阶梯」→ 档位由估值阈值换算，未达阈值则不给买单",
@@ -135,7 +227,6 @@
     "「突破条件单追涨（T1 型）」→ 取消，任何形式的追涨买入一律禁止",
     "「每日十章节完整报告」→ 改为每日精简估值监控 + 季度/事件驱动完整报告"
   ],
-
   "automation_prompt_overrides": {
     "note": "下次运行请在日指令中替换以下条款，或直接声明「按 strategy.json 执行」，优先级高于旧模板。",
     "replace": [
